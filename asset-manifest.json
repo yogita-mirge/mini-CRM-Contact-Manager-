@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mini-CRM-Contact-Manager-/static/css/main.16b48f5f.css",
+    "main.js": "/mini-CRM-Contact-Manager-/static/js/main.dd029062.js",
+    "index.html": "/mini-CRM-Contact-Manager-/index.html",
+    "main.16b48f5f.css.map": "/mini-CRM-Contact-Manager-/static/css/main.16b48f5f.css.map",
+    "main.dd029062.js.map": "/mini-CRM-Contact-Manager-/static/js/main.dd029062.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16b48f5f.css",
+    "static/js/main.dd029062.js"
+  ]
+}
